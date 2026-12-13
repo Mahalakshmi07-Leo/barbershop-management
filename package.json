@@ -1,0 +1,13 @@
+{
+  "name": "barbershop-management",
+  "version": "1.0.0",
+  "description": "Barbershop Management System - simple full stack project (Node.js + Express + JSON storage)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mxlmvit7iuvc",
+    "customerName": "deena",
+    "phone": "1234567892",
+    "service": "Haircut + Beard",
+    "barber": "Karthik",
+    "date": "2026-12-23",
+    "time": "12:27",
+    "price": 280,
+    "status": "Completed",
+    "createdAt": "2026-12-13T09:20:39.163Z"
+  },
+  {
+    "id": "mxln4vdev8hr",
+    "customerName": "gohul",
+    "phone": "8993777868",
+    "service": "Haircut + Beard",
+    "barber": "Suresh",
+    "date": "2026-12-31",
+    "time": "19:58",
+    "price": 280,
+    "status": "Booked",
+    "createdAt": "2026-12-13T09:27:55.346Z"
+  },
+  {
+    "id": "mxlovfkwmrio",
+    "customerName": "deena",
+    "phone": "7877860846",
+    "service": "Beard Trim",
+    "barber": "Suresh",
+    "date": "2026-12-30",
+    "time": "15:47",
+    "price": 100,
+    "status": "Booked",
+    "createdAt": "2026-12-13T10:16:34.209Z"
+  },
+  {
+    "id": "mxlpsgmtzr8l",
+    "customerName": "kavi",
+    "phone": "7777777777",
+    "service": "Haircut",
+    "barber": "Karthik",
+    "date": "2026-12-23",
+    "time": "16:14",
+    "price": 200,
+    "status": "Completed",
+    "createdAt": "2026-12-13T10:42:15.221Z"
+  },
+  {
+    "id": "mxlqggroh0xp",
+    "customerName": "nhj",
+    "phone": "3333333333",
+    "service": "Haircut",
+    "barber": "Karthik",
+    "date": "2026-12-16",
+    "time": "16:34",
+    "price": 200,
+    "status": "Completed",
+    "createdAt": "2026-12-13T11:00:55.140Z"
+  },
+  {
+    "id": "mxlqlaaqyomk",
+    "customerName": "thy",
+    "phone": "1234567892",
+    "service": "Haircut + Beard",
+    "barber": "Karthik",
+    "date": "2026-12-24",
+    "time": "12:35",
+    "price": 280,
+    "status": "Completed",
+    "createdAt": "2026-12-13T11:04:40.034Z"
+  }
+]
